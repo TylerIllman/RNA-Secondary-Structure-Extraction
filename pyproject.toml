@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rna-structure-extraction"
+version = "0.1.0"
+description = "RNA secondary structure extraction/decoding utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flax",
+    "jax",
+    "jaxlib",
+    "joblib",
+    "matplotlib",
+    "networkx",
+    "numpy",
+    "optax",
+    "pandas",
+    "scikit-learn",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rna_structure_extraction*"]
